@@ -3,3 +3,4 @@
 - 🔍 **Status:** Open to internship opportunities 
 - 💼 **LinkedIn:** [linkedin.com/in/álvaro-lópez-campos-0015783b0](https://www.linkedin.com/in/álvaro-lópez-campos-0015783b0)
 - 📧 **Email:** [alvaro.lopezcampos99@gmail.com](mailto:alvaro.lopezcampos99@gmail.com)
+- - [mini-nortelog-k8s](https://github.com/alvarolopezcampos/mini-nortelog-k8s): Kubernetes local con k3d, manifiestos con Kustomize, Makefile y CI con despliegue real en k3d.
